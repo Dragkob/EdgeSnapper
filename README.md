@@ -19,8 +19,8 @@ The toolkit provides both: Live in-memory inspection & Offline forensic dump ana
 
 | Path | Method | Workflow | Result |
 |---|---|---|---|
-| **Path Alpha** | **Live In-Memory Extraction** | `EdgeSnapper.cpp` locates the target `msedge.exe` process, acquires a read handle, creates a PSS snapshot context, scans committed RW memory regions with regex-based parsing, and prints matching credential patterns directly to the console | ✅ No dump file written to disk |
-| **Path Beta** | **Disk Dump + Offline Parsing** | `EdgeSnapperOnDisk.cpp` snapshots the Edge process and writes a full-memory `.dmp` using `MiniDumpWriteDump`. The resulting dump is then processed by the PowerShell parser `credHarvester.ps1` for offline extraction and filtering | ✅ Persistent forensic artifact for post-analysis |
+| **Path Beta** | **Live In-Memory Extraction** | `EdgeSnapper.cpp` locates the target `msedge.exe` process, acquires a read handle, creates a PSS snapshot context, scans committed RW memory regions with regex-based parsing, and prints matching credential patterns directly to the console | ✅ No dump file written to disk |
+| **Path Alpha** | **Disk Dump + Offline Parsing** | `EdgeSnapperOnDisk.cpp` snapshots the Edge process and writes a full-memory `.dmp` using `MiniDumpWriteDump`. The resulting dump is then processed by the PowerShell parser `credHarvester.ps1` for offline extraction and filtering | ✅ Persistent forensic artifact for post-analysis |
 
 
 ## Suite Components
